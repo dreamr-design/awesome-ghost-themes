@@ -38,6 +38,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 ## Business and landing pages
 
 - [Bramblecut](https://github.com/dreamr-design/farm-csa-ghost) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
+- [Brasswick](https://github.com/dreamr-design/coffee-roaster-ghost) - A specialty coffee roaster.
 
 ## Documentation
 
