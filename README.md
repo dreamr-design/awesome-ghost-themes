@@ -22,6 +22,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Business and landing pages](#business-and-landing-pages)
 - [Documentation](#documentation)
 - [Portfolios and resumes](#portfolios-and-resumes)
+- [Shops](#shops)
 - [Contributing](#contributing)
 
 ## Blogs
@@ -39,6 +40,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 
 - [Bramblecut](https://github.com/dreamr-design/bramblecut-ghost) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
 - [Brasswick](https://github.com/dreamr-design/brasswick-ghost) - A specialty coffee roaster.
+- [Merrow](https://github.com/dreamr-design/merrow-ghost) - A luxury real estate brokerage: listings, services, fees.
 
 ## Documentation
 
@@ -48,6 +50,11 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 
 - [Azure](https://github.com/Woolball/Azure) - Professional portfolio with project pages, a writing section and a contact pop-up.
 - [Edge](https://github.com/TryGhost/Edge) - Ghost's official portfolio for creative professionals, with a bare layout that shows the work.
+
+## Shops
+
+- [Anther](https://github.com/dreamr-design/anther-ghost) - An editorial flower studio: weekly subscriptions, events, and workshops.
+- [Sublevel](https://github.com/dreamr-design/sublevel-ghost) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 
 <!-- awesome:footer -->
 ## Contributing
