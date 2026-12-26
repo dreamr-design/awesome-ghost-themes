@@ -42,6 +42,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Brasswick](https://github.com/dreamr-design/brasswick-ghost) - A specialty coffee roaster.
 - [Merrow](https://github.com/dreamr-design/merrow-ghost) - A luxury real estate brokerage: listings, services, fees.
 - [Otterlight](https://github.com/dreamr-design/otterlight-ghost) - A modern dental clinic: calm, friendly, treatment plans.
+- [Surgehall](https://github.com/dreamr-design/surgehall-ghost) - A high-energy fitness studio: classes, coaching, memberships.
 
 ## Documentation
 
